@@ -1,42 +1,63 @@
-\# Customer Segmentation using K-Means Clustering
+# Customer Segmentation using K-Means Clustering
 
+This is a data science project aimed at segmenting customers based on their behavior and attributes using K-Means Clustering. It helps businesses understand distinct customer groups and target them more effectively.
 
+---
 
-This project segments customers into different groups using K-Means Clustering based on their annual income and spending score.
-
-
-
-\## Folder Structure
+## 📁 Project Structure
 
 
 
 
+---
 
-\## Tech Stack
+## 🧠 Problem Statement
 
+Businesses need to understand customer patterns to optimize their marketing strategies. In this project, we apply clustering techniques to group customers with similar characteristics.
 
+---
 
-\- Python
+## 📊 Technologies Used
 
-\- Pandas
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
 
-\- Matplotlib
+---
 
-\- Seaborn
+## 🔍 Project Steps
 
-\- Scikit-learn
+1. **Data Loading and Exploration**
+2. **Data Visualization**
+3. **Feature Scaling**
+4. **Finding Optimal Clusters using Elbow Method**
+5. **K-Means Clustering**
+6. **Cluster Analysis and Visualization**
 
-\- Jupyter Notebook
+---
 
+## 📌 Key Outcomes
 
+- Identified optimal number of customer segments
+- Visualized clusters using scatter plots
+- Gained insights into customer behavior for marketing
 
-\## Output
+---
 
+## ✅ How to Run
 
+1. Clone this repository
+2. Run `customer_segmentation.ipynb` using Jupyter Notebook
+3. Make sure `customerdata.csv` is in the `data/` folder
 
-\- Elbow method to choose optimal clusters
+---
 
-\- Customer groups visualized using scatter plot
+## 📬 Contact
 
-
-
+Made by **Shubham Maruti Pawar**  
+📧 Email: shubhammarutipawar@gmail.com  
+🔗 GitHub: [shubhampawar2808](https://github.com/shubhampawar2808)
